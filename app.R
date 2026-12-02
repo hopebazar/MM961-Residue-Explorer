@@ -4,7 +4,39 @@
 # Complete application (candidate version for local testing)
 # ============================================================
 
-# 1. CLIENT FUNCTIONS ---------------------------
+# 1. Librarys and CLIENT FUNCTIONS ---------------------------
+
+# ============================================================
+# MM961 - Data Dashboards with RShiny
+# Final Project: Residue Explorer
+# Client: ThinTin Toy Traders
+# ============================================================
+
+
+# 1. PACKAGES AND CLIENT FUNCTIONS ---------------------------
+
+# Shiny provides the application structure, user interface
+# components and reactive programming functionality.
+library(shiny)
+
+# ggplot2 is used to create statistical plots and
+# export them as PNG files.
+library(ggplot2)
+
+# dplyr is used for data manipulation, filtering
+# and combining investigation decisions.
+library(dplyr)
+
+# ggiraph provides interactive plots and allows analysts
+# to select individual observations.
+# Course reference: Week 5 - Interactive plots.
+library(ggiraph)
+
+# nortest provides the Anderson-Darling normality test.
+library(nortest)
+
+# scales provides axis formatting and date breaks.
+library(scales)
 
 
 # The two client functions must remain unchanged.
